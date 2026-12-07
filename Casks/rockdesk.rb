@@ -1,11 +1,11 @@
 cask "rockdesk" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.27"
-  sha256 arm:   "6c34495235a75c06b795d1e44053290fc8449b698579ab756dbfd0e8708b8be9",
-         intel: "d5eaee98945c8b56279c3dfa3938a663e0c96170820c01568dc978231ad8a1bc"
+  version "1.0.28"
+  sha256 arm:   "a03f9ac699859ddd69b72a6d22b99231664c795f5413b3826a1d62dbf6d57ace",
+         intel: "b2e441e148e55e9d725184985450481bf11445ef296735dfed379f7e638e718e"
 
-  url "https://rockdesk.io/download/rockdesk-#{version}-macos-#{arch}.dmg"
+  url "https://rockdesk.io/download/rockdesk-#{version}-macos-#{arch}.dmg?b=ed07e3a"
   name "RockDesk"
   desc "P2P remote desktop, 1-RTT FUSE mount, CLI and native MCP server via 9-digit ID"
   homepage "https://rockdesk.io/"
