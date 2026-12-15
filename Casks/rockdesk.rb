@@ -1,9 +1,9 @@
 cask "rockdesk" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.33"
-  sha256 arm:   "8e91d1366dc3fec61892130a941adad20c6f9f3041783a199419028e296422f7",
-         intel: "aac5d228d7d46a1e05811d79b05494b0534e5b7f35f727403d95e0a2a15d7a42"
+  version "1.0.34"
+  sha256 arm:   "62e9c005bea8d0077f64083302bbff2e6de219ff0ce6829c7616eb57f22304b2",
+         intel: "ca5b81069708a612758cf64f79ce50df36575253d11e2f70ba589e24c8f46a33"
 
   url "https://rockdesk.io/download/rockdesk-#{version}-macos-#{arch}.dmg"
   name "RockDesk"
